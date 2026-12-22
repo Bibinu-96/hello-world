@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hello, World. — A Greeting for the Open Web</title>
+  <meta name="description" content="A minimal, multilingual Hello World page crafted for the open web." />
+  <meta property="og:title" content="Hello, World." />
+  <meta property="og:description" content="A minimal, multilingual Hello World page crafted for the open web." />
+  <meta property="og:type" content="website" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='28' fill='%231c1917'/%3E%3Ccircle cx='32' cy='32' r='9' fill='%23faf7f2'/%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Instrument+Sans:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="page-shell">
+    <header class="site-header">
+      <a href="#top" class="wordmark" id="brand-link">hello.world</a>
+      <div class="header-controls">
+        <span class="meta-clock" id="utc-clock" aria-label="Current UTC time">00:00:00 UTC</span>
+        <button type="button" class="icon-btn" id="theme-toggle" aria-label="Switch color theme" title="Toggle theme (T)">
+          <svg class="icon-sun" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+      </div>
+    </header>
+
+    <main id="top" class="hero">
+      <div class="greeting-stage" aria-live="polite" aria-atomic="true">
+        <p class="eyebrow" id="greeting-lang">English · Latin script</p>
+        <h1 class="headline" id="greeting-text">Hello, World.</h1>
+        <p class="subtitle" id="greeting-note">A first message sent out onto the open web.</p>
+      </div>
+
+      <div class="actions">
+        <button type="button" class="btn-primary" id="next-greeting-btn">
+          <span>Next greeting</span>
+          <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M5 12h14"></path>
+            <path d="m12 5 7 7-7 7"></path>
+          </svg>
+        </button>
+        <button type="button" class="btn-secondary" id="copy-link-btn">
+          <span id="copy-link-label">Copy page link</span>
+        </button>
+      </div>
+
+      <nav class="language-strip" aria-label="Choose a greeting language" id="language-strip"></nav>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-item">
+        <span class="footer-label">Status</span>
+        <span class="footer-value">Static HTML · CSS · JS</span>
+      </div>
+      <div class="footer-item">
+        <span class="footer-label">Greetings waved</span>
+        <span class="footer-value tabular" id="wave-count">1</span>
+      </div>
+      <div class="footer-item">
+        <span class="footer-label">Shortcuts</span>
+        <span class="footer-value"><kbd>Space</kbd> next · <kbd>T</kbd> theme</span>
+      </div>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
