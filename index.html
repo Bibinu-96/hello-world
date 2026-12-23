@@ -1,76 +1,131 @@
 <!DOCTYPE html>
-<html lang="en" data-theme="light">
+<html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Hello World from Vipin</title>
-  <meta name="description" content="A minimal, multilingual Hello World page crafted for the open web." />
-  <meta property="og:title" content="Hello World from Vipin" />
-  <meta property="og:description" content="A minimal, multilingual Hello World page crafted for the open web." />
-  <meta property="og:type" content="website" />
-  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='28' fill='%231c1917'/%3E%3Ccircle cx='32' cy='32' r='9' fill='%23faf7f2'/%3E%3C/svg%3E" />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Instrument+Sans:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="style.css" />
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Vipin K · Backend Software Engineer</title>
+<meta name="description" content="Vipin K - Backend Software Engineer specialising in Java, Golang, Kubernetes and Cloud-native systems" />
+<meta name="theme-color" content="#05050c" />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Sora:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css" />
 </head>
 <body>
-  <div class="page-shell">
-    <header class="site-header">
-      <a href="#top" class="wordmark" id="brand-link">hello.world</a>
-      <div class="header-controls">
-        <span class="meta-clock" id="utc-clock" aria-label="Current UTC time">00:00:00 UTC</span>
-        <button type="button" class="icon-btn" id="theme-toggle" aria-label="Switch color theme" title="Toggle theme (T)">
-          <svg class="icon-sun" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-            <circle cx="12" cy="12" r="4"></circle>
-            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
-          </svg>
-          <svg class="icon-moon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
-          </svg>
-        </button>
-      </div>
-    </header>
 
-    <main id="top" class="hero">
-      <div class="greeting-stage" aria-live="polite" aria-atomic="true">
-        <p class="eyebrow" id="greeting-lang">English · Latin script</p>
-        <h1 class="headline" id="greeting-text">Hello World from Vipin</h1>
-        <p class="subtitle" id="greeting-note">A greeting from Vipin, published on GitHub Pages.</p>
-      </div>
+<!-- Scroll progress indicator -->
+<div class="scroll-progress" id="scrollProgress"></div>
 
-      <div class="actions">
-        <button type="button" class="btn-primary" id="next-greeting-btn">
-          <span>Next greeting</span>
-          <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-            <path d="M5 12h14"></path>
-            <path d="m12 5 7 7-7 7"></path>
-          </svg>
-        </button>
-        <button type="button" class="btn-secondary" id="copy-link-btn">
-          <span id="copy-link-label">Copy page link</span>
-        </button>
-      </div>
+<!-- Space background layers -->
+<canvas id="starfield"></canvas>
+<div class="aurora"></div>
+<div class="pulse-grid"></div>
+<div class="nebula nebula-1"></div>
+<div class="nebula nebula-2"></div>
+<div class="nebula nebula-3"></div>
+<div class="warp-lines" id="warpLines"></div>
+<div class="comet-layer" id="cometLayer" aria-hidden="true"></div>
+<div class="grain"></div>
+<div class="cursor-glow" id="cursorGlow"></div>
 
-      <nav class="language-strip" aria-label="Choose a greeting language" id="language-strip"></nav>
-    </main>
-
-    <footer class="site-footer">
-      <div class="footer-item">
-        <span class="footer-label">Status</span>
-        <span class="footer-value">Static HTML · CSS · JS</span>
-      </div>
-      <div class="footer-item">
-        <span class="footer-label">Greetings waved</span>
-        <span class="footer-value tabular" id="wave-count">1</span>
-      </div>
-      <div class="footer-item">
-        <span class="footer-label">Shortcuts</span>
-        <span class="footer-value"><kbd>Space</kbd> next · <kbd>T</kbd> theme</span>
-      </div>
-    </footer>
+<!-- Loader -->
+<div class="loader" id="loader" role="status" aria-label="Loading portfolio">
+  <div class="loader-orbit">
+    <div class="loader-planet"></div>
+    <div class="loader-ring"></div>
+    <div class="loader-ring-2"></div>
   </div>
+  <div class="loader-text">INITIALIZING TRANSMISSION<span class="dots">...</span></div>
+  <div class="loader-progress"><div class="loader-progress-bar" id="loaderBar"></div></div>
+</div>
 
-  <script src="script.js"></script>
+<!-- Nav -->
+<nav class="navbar" id="navbar" role="navigation" aria-label="Main navigation">
+  <a href="#home" class="logo" id="logoMount">V<span>K</span><span class="logo-dot">.</span></a>
+  <ul class="nav-links" id="navLinksMount" role="list"></ul>
+  <a href="#contact" class="nav-cta">Transmit <span>&#8599;</span></a>
+  <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation" aria-expanded="false">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<main>
+
+  <!-- HERO -->
+  <section id="home" class="hero">
+    <div class="hero-content" id="heroContentMount">
+      <!-- rendered by render.js -->
+    </div>
+
+    <div class="hero-orbit-system" id="heroOrbitMount" aria-hidden="true">
+      <div class="planet-core">
+        <div class="planet-core-glow"></div>
+        <div class="planet-core-surface"></div>
+      </div>
+      <!-- orbit rings + satellites rendered by render.js -->
+    </div>
+
+    <a href="#about" class="scroll-cue" aria-label="Scroll to About"><span></span>Scroll</a>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="section about">
+    <div class="section-head" data-reveal id="aboutHeadMount"></div>
+    <div class="about-grid">
+      <div class="about-text" data-reveal id="aboutTextMount"></div>
+      <div class="about-card" data-reveal>
+        <div class="card-glow"></div>
+        <div class="terminal" role="region" aria-label="Terminal output">
+          <div class="terminal-head">
+            <span class="dot red" title="Close"></span>
+            <span class="dot yellow" title="Minimise"></span>
+            <span class="dot green" title="Maximise"></span>
+            <span class="terminal-title" id="terminalTitle">vipin@backend:~</span>
+          </div>
+          <div class="terminal-body" id="terminalBody"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills" class="section skills">
+    <div class="section-head" data-reveal id="skillsHeadMount"></div>
+    <div class="skills-galaxy" id="skillsGalaxy" role="list" aria-label="Technology skills"></div>
+  </section>
+
+  <!-- EXPERIENCE -->
+  <section id="experience" class="section experience">
+    <div class="section-head" data-reveal id="experienceHeadMount"></div>
+    <div class="timeline" id="timelineMount">
+      <div class="timeline-track" aria-hidden="true"></div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects" class="section projects">
+    <div class="section-head" data-reveal id="projectsHeadMount"></div>
+    <div class="projects-grid" id="projectsGridMount"></div>
+  </section>
+
+  <!-- EDUCATION -->
+  <section id="education" class="section education">
+    <div class="section-head" data-reveal id="educationHeadMount"></div>
+    <div id="educationCardMount"></div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="section contact">
+    <div class="contact-bg"><div class="blackhole" aria-hidden="true"></div></div>
+    <div class="section-head center" data-reveal id="contactHeadMount"></div>
+    <div class="contact-grid" data-reveal id="contactGridMount" role="list"></div>
+  </section>
+
+  <footer class="footer" id="footerMount" role="contentinfo"></footer>
+
+</main>
+
+<script src="render.js"></script>
+<script src="script.js"></script>
 </body>
 </html>
