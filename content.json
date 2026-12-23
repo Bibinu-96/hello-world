@@ -1,0 +1,198 @@
+{
+  "name": "Vipin K",
+  "title": "Backend Software Engineer",
+  "logoInitials": "VK",
+  "nav": [
+    { "label": "Home", "section": "home" },
+    { "label": "About", "section": "about" },
+    { "label": "Skills", "section": "skills" },
+    { "label": "Experience", "section": "experience" },
+    { "label": "Projects", "section": "projects" },
+    { "label": "Education", "section": "education" },
+    { "label": "Contact", "section": "contact" }
+  ],
+  "hero": {
+    "tag": "ORBITING SINCE 2018 · BACKEND SYSTEMS ENGINEER",
+    "headline": [
+      { "text": "Engineering the", "style": "plain" },
+      { "text": "backbone", "style": "gradient-glitch" },
+      { "text": "of distributed systems.", "style": "plain" }
+    ],
+    "sub": "I'm <strong>Vipin K</strong> — a Backend Software Engineer with 7+ years building cloud-native, scalable systems across <em>Java, Spring Boot, Golang, Python</em> and <em>Kubernetes</em>. Currently engineering 5G core network functions at Ericsson.",
+    "actions": [
+      { "label": "Explore Work", "href": "#projects", "variant": "primary" },
+      { "label": "Get in Touch", "href": "#contact", "variant": "ghost" }
+    ],
+    "stats": [
+      { "value": 7, "suffix": "+", "label": "Years Experience" },
+      { "value": 3, "suffix": "", "label": "Global Companies" },
+      { "value": 17, "suffix": "", "label": "Core Technologies" },
+      { "value": 67, "suffix": "%", "label": "API Latency Cut" }
+    ],
+    "satellites": [
+      { "label": "Java" },
+      { "label": "Go" },
+      { "label": "K8s" },
+      { "label": "AWS" },
+      { "label": "Kafka" }
+    ]
+  },
+  "about": {
+    "sectionIndex": "01",
+    "titlePrefix": "Mission",
+    "titleHighlight": "Briefing",
+    "desc": "A summary transmitted from seven years across the backend stack.",
+    "paragraphs": [
+      "Backend Software Engineer with <strong>7+ years of experience</strong> building scalable, cloud-native backend systems. Proficient in <strong>Java (Spring Boot)</strong>, <strong>Golang</strong>, <strong>Python</strong>, and <strong>Node.js</strong>, with a strong focus on microservices, Kubernetes, and cloud infrastructure (AWS).",
+      "Skilled at delivering robust APIs and distributed systems in fast-paced environments — from telecom-grade 5G core networks to network-access-control platforms and ML-driven analytics pipelines."
+    ],
+    "badges": ["Microservices", "Distributed Systems", "Cloud Native", "REST APIs", "Event-Driven Architecture"],
+    "terminal": {
+      "user": "vipin@backend:~",
+      "lines": [
+        { "text": "$ whoami", "type": "cmd" },
+        { "text": "vipin_k · backend_engineer", "type": "out" },
+        { "text": "$ cat core_stack.json", "type": "cmd" },
+        { "text": "{", "type": "out" },
+        { "text": "  \"languages\": [\"Java\", \"Go\", \"Python\"],", "type": "out" },
+        { "text": "  \"frameworks\": [\"Spring Boot\", \"Django\"],", "type": "out" },
+        { "text": "  \"infra\": [\"Kubernetes\", \"AWS\", \"Docker\"],", "type": "out" },
+        { "text": "  \"messaging\": [\"Kafka\", \"RabbitMQ\"],", "type": "out" },
+        { "text": "  \"experience_years\": 7", "type": "out" },
+        { "text": "}", "type": "out" },
+        { "text": "$ ./deploy --env production", "type": "cmd" },
+        { "text": "✔ systems nominal. ready for launch.", "type": "out" }
+      ]
+    }
+  },
+  "skills": {
+    "sectionIndex": "02",
+    "titlePrefix": "Tech",
+    "titleHighlight": "Constellation",
+    "desc": "Every star in this system is a tool forged through real production fire.",
+    "items": [
+      { "name": "Java", "color": "#f97316" },
+      { "name": "Spring Boot", "color": "#22c55e" },
+      { "name": "Spring Security", "color": "#16a34a" },
+      { "name": "Hibernate", "color": "#eab308" },
+      { "name": "Golang", "color": "#5eead4" },
+      { "name": "Python", "color": "#60a5fa" },
+      { "name": "Django", "color": "#4ade80" },
+      { "name": "Docker", "color": "#38bdf8" },
+      { "name": "SQL", "color": "#a78bfa" },
+      { "name": "MongoDB", "color": "#4ade80" },
+      { "name": "Git", "color": "#fb923c" },
+      { "name": "Kubernetes", "color": "#60a5fa" },
+      { "name": "Kafka", "color": "#f472b6" },
+      { "name": "RabbitMQ", "color": "#fb923c" },
+      { "name": "AWS S3", "color": "#fbbf24" },
+      { "name": "AWS RDS", "color": "#fbbf24" },
+      { "name": "AWS EKS", "color": "#fbbf24" }
+    ]
+  },
+  "experience": {
+    "sectionIndex": "03",
+    "titlePrefix": "Flight",
+    "titleHighlight": "Log",
+    "desc": "A timeline of missions across telecom, network security and enterprise cloud.",
+    "items": [
+      {
+        "title": "Software Engineer 3",
+        "company": "Ericsson",
+        "location": "Bangalore",
+        "period": "Aug 2025 — Present",
+        "achievements": [
+          "Working on Ericsson EP5G (Ericsson Packet Core for 5G), a next-generation cloud-native 5G core network solution",
+          "Developing and maintaining backend microservices for 5G network functions using Java and Golang",
+          "Implementing scalable solutions for handling high-throughput network traffic in containerized environments",
+          "Contributing to the evolution of 5G core network architecture with focus on performance and reliability"
+        ],
+        "tags": ["Java", "Golang", "5G Core", "Kubernetes"]
+      },
+      {
+        "title": "Software Engineer",
+        "company": "CISCO",
+        "location": "Bangalore",
+        "period": "Mar 2021 — Jun 2025",
+        "achievements": [
+          "Built and maintained backend services for Cisco ISE Profiler, enhancing device classification using Java &amp; Spring Boot",
+          "Integrated RabbitMQ for asynchronous communication between services",
+          "Used Hibernate for ORM and wrote custom SQL queries for edge cases to optimize data handling on Oracle Database",
+          "Implemented customer authorization for Cisco ISE Profiler using Spring Security",
+          "Contributed to Cisco AIAnalytics, enabling ML-based device profiling by streaming endpoint data to AWS S3 using Golang",
+          "Maintained Airflow DAGs orchestrating ML profiling jobs on AWS EMR — from S3 extraction to RDS load",
+          "Identified and resolved a critical incompatibility bug in AWS EMR PySpark jobs, preventing production disruptions and saving <strong>millions in cost</strong>",
+          "Wrote Python functional tests to validate enhancements in the Profiler component",
+          "Developed Java and Golang microservices in a Kubernetes-based Cisco DNAC environment, backed by MongoDB",
+          "Integrated Kafka consumers for reactive, event-driven workflows"
+        ],
+        "tags": ["Spring Boot", "RabbitMQ", "Hibernate", "AWS S3/EMR/RDS", "Kafka", "MongoDB"]
+      },
+      {
+        "title": "Software Engineer",
+        "company": "Oracle",
+        "location": "Bangalore",
+        "period": "Jul 2018 — Mar 2021",
+        "achievements": [
+          "Developed backend services for a content management system using Java (JAX-RS Jersey)",
+          "Built REST APIs and wrote SQL queries for the admin module",
+          "Implemented server-side presentation generation using Aspose Java Library",
+          "Improved API response time by <strong>67%</strong> via materialized views and Gzip compression",
+          "Contributed to splitting a large monolithic REST application into multiple microservices",
+          "Automated CI/CD pipelines using GitLab and Python",
+          "Experienced in deploying and managing applications on WebLogic Server"
+        ],
+        "tags": ["Java", "JAX-RS", "SQL", "CI/CD", "WebLogic"]
+      }
+    ]
+  },
+  "projects": {
+    "sectionIndex": "04",
+    "titlePrefix": "Launch",
+    "titleHighlight": "Pad",
+    "desc": "Independent builds sent beyond the day job's orbit.",
+    "items": [
+      {
+        "name": "Real-Time Chat App",
+        "location": "Bangalore",
+        "period": "2020",
+        "description": [
+          "Built a real-time chat application with Flutter frontend and Node.js backend using Socket.IO for messaging",
+          "Integrated Google Firestore (free tier) for data storage, deployed backend on Heroku (free tier)",
+          "Enabled users to send messages to people in their contact list"
+        ],
+        "tags": ["Flutter", "Node.js", "Socket.IO", "Firestore", "Heroku"]
+      }
+    ],
+    "ghostCard": {
+      "text": "More missions currently in transit —<br/>check back soon."
+    }
+  },
+  "education": {
+    "sectionIndex": "05",
+    "titlePrefix": "Launch",
+    "titleHighlight": "Origin",
+    "desc": "Where the trajectory began.",
+    "items": [
+      {
+        "degree": "Bachelor of Engineering",
+        "institution": "Coimbatore Institute of Technology",
+        "location": "Coimbatore",
+        "period": "2014 — 2018"
+      }
+    ]
+  },
+  "contact": {
+    "sectionIndex": "06",
+    "titlePrefix": "Open a",
+    "titleHighlight": "Transmission",
+    "desc": "Have a mission in mind? Signal me on any frequency below.",
+    "tiles": [
+      { "icon": "✉", "label": "Email", "value": "kennadyvipin5@gmail.com", "href": "mailto:kennadyvipin5@gmail.com" },
+      { "icon": "☎", "label": "Phone", "value": "+91 98434 37977", "href": "tel:9843437977" },
+      { "icon": "in", "label": "LinkedIn", "value": "/in/vipin96", "href": "https://linkedin.com/in/vipin96" },
+      { "icon": "⌥", "label": "GitHub", "value": "/Bibinu-96", "href": "https://github.com/Bibinu-96/" }
+    ]
+  },
+  "footer": "Designed &amp; engineered by Vipin K · Transmitted from planet Earth, 2026"
+}
