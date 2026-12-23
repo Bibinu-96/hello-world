@@ -3,8 +3,8 @@ const GREETINGS = [
     code: "en",
     label: "English",
     meta: "English · Latin script",
-    text: "Hello, World.",
-    note: "A first message sent out onto the open web.",
+    text: "Hello World from Vipin",
+    note: "A greeting from Vipin, published on GitHub Pages.",
     dir: "ltr",
   },
   {
